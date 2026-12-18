@@ -1,0 +1,17 @@
+{
+  "name": "sql-transactions-isolation-locking",
+  "displayName": "Transaction Isolation Levels, Deadlocks, and Row-Level Locking (Mức Cô lập Giao dịch SQL, Deadlocks và Khóa Mức Dòng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-transactions-isolation-locking",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Transaction Isolation Levels, Deadlocks, and Row-Level Locking | Mức Cô lập Giao dịch SQL, Deadlocks và Khóa Mức Dòng - Cấu hình mức cô lập giao dịch SQL phù hợp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-transactions-isolation-locking (Mức Cô lập Giao dịch SQL, Deadlocks và Khóa Mức Dòng) to my current task",
+    "Validate inputs and checklist for sql-transactions-isolation-locking"
+  ]
+}
